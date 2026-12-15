@@ -1,3 +1,3 @@
-# MMA App — landing (build)
+# mma-landing
 
-Solo el HTML compilado de la página de espera. El código fuente está en un repo privado.
+Redirección a https://mma-app-landing.vittocatanese5890.workers.dev (ver ADR-009 en el repo privado).
